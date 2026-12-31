@@ -1,0 +1,6 @@
+{
+  "name": "WP SEO Content Appender Studio",
+  "description": "WordPress plugin builder and live API bridge for reading product or blog URLs and appending clean, non-repetitive, SEO-optimized paragraphs without half-spaces or extra HTML code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

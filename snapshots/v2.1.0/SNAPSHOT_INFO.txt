@@ -1,0 +1,14 @@
+Snapshot: v2.1.0 (Stable Verified Checkpoint)
+Saved At: 2026-12-21
+Includes:
+- server.ts
+- shared/tiroojhTemplate.ts
+- shared/wpPluginFiles.ts
+- src/types.ts
+- src/App.tsx
+- src/components/LiveStudio.tsx
+- src/components/UnifiedSyncBar.tsx
+- src/components/InstallGuide.tsx
+
+To restore v2.1.0 in one command:
+cp -r snapshots/v2.1.0/server.ts snapshots/v2.1.0/shared snapshots/v2.1.0/src .

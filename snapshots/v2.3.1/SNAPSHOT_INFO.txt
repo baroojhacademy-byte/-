@@ -1,0 +1,10 @@
+Checkpoint: v2.3.1 (Stable Approved Release)
+Saved At: 2026-12-22
+Includes:
+- Smart deduplicated semantic merge (smart_merge) + original media preservation + 1-click backup rollback
+- Step 05 Interactive Product Cards Workspace in both Web Studio and WP Admin
+- Unlimited Category Loading + Single-Link Mode + Single Product Meta Box
+- Exact 8 SEO Rules (H1 as primary keyword 5x total / 0x in H2-H3, 2 opening paragraphs >=3 lines, 500-900 words, 5 secondary keywords 2x each, skincare/beauty expert tone, zero fluff/اگر به دنبال, zero ZWNJ)
+- Pipe-separated Meta Description <= 155 chars (2x main keyword + خرید با بهترین قیمت + secondary keywords)
+- Tiroojh Closing Trust Box (shortened heading + 1-line purchase summary + 2-line store trust bio)
+- Interactions API resilient multi-model retry & fallback (gemini-3.5-flash-lite + gemini-helium + gemini-4-hydrogen)
